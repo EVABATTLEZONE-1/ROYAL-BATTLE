@@ -1,1 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ROYAL BATTLE</title>
 
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+
+background:linear-gradient(180deg,#020617,#071329,#000);
+color:white;
+text-align:center;
+overflow-x:hidden;
+
+}
+
+body::before{
+
+content:"";
+position:fixed;
+width:500px;
+height:500px;
+background:#005eff;
+filter:blur(180px);
+top:-200px;
+left:-150px;
+opacity:.25;
+z-index:-2;
+
+}
+
+body::after{
+
+content:"";
+position:fixed;
+width:450px;
+height:450px;
+background:gold;
+filter:blur(180px);
+right:-150px;
+bottom:-150px;
+opacity:.18;
+z-index:-2;
+
+}
+
+.container{
+
+width:92%;
+max-width:900px;
+margin:auto;
+padding:25px;
+
+}
+
+.logo{
+
+width:200px;
+display:block;
+margin:30px auto;
+border-radius:22px;
+box-shadow:
+0 0 25px #0077ff,
+0 0 40px gold;
+
+animation:float 3s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+}
+
+h1{
+
+font-size:52px;
+font-weight:bold;
+margin-top:15px;
+
+background:linear-gradient(90deg,#fff,#ffd700,#4da6ff,#ffd700);
+
+background-size:300%;
+
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+
+animation:title 5s linear infinite;
+
+}
+
+@keyframes title{
+
+100%{
+
+background-position:300%;
+
+}
+
+}
+
+.tag{
+
+font-size:22px;
+color:#ddd;
+margin:15px 0 35px;
+
+}
+
+.download-box{
+
+display:flex;
+justify-content:center;
+
+}
+
+.download{
+
+display:inline-block;
+
+padding:18px 45px;
+
+border-radius:15px;
+
+background:#0a1025;
+
+border:2px solid gold;
+
+text-decoration:none;
+
+color:white;
+
+font-size:24px;
+
+font-weight:bold;
+
+box-shadow:
+0 0 18px gold,
+0 0 30px #0066ff;
+
+transition:.3s;
+
+}
+
+.download:hover{
+
+transform:scale(1.05);
+
+box-shadow:
+0 0 25px gold,
+0 0 45px #00aaff;
+
+}
+
+.whatsapp{
+
+display:inline-block;
+
+margin-top:20px;
+
+padding:15px 35px;
+
+border-radius:15px;
+
+text-decoration:none;
+
+font-size:20px;
+
+font-weight:bold;
+
+color:white;
+
+background:linear-gradient(45deg,#25D366,#128C7E);
+
+box-shadow:
+0 0 18px #25D366,
+0 0 35px #128C7E;
+
+transition:.3s;
+
+}
+
+.whatsapp:hover{
+
+transform:scale(1.05);
+
+}
+
+.card{
+
+background:#111827;
+
+margin-top:28px;
+
+padding:28px;
+
+border-radius:20px;
+
+border:1px solid rgba(255,215,0,.35);
+
+box-shadow:
+0 0 20px rgba(0,120,255,.3);
+
+transition:.35s;
+
+}
+
+.card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:
+0 0 30px gold,
+0 0 40px #0077ff;
+
+}
+
+.card h2{
+
+color:#ffd700;
+margin-bottom:10px;
+
+}
+
+.card p{
+
+font-size:18px;
+color:#ddd;
+
+}
+
+footer{
+
+margin:50px 0 20px;
+color:#888;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="royalbattle.jpeg" class="logo">
+
+<h1>ROYAL BATTLE</h1>
+
+<div class="tag">
+India's Ultimate Free Fire Tournament Platform 👑
+</div>
+
+<div class="download-box">
+
+<a class="download" href="#">
+⬇ DOWNLOAD SOON
+</a>
+
+</div>
+
+<a class="whatsapp"
+href="https://chat.whatsapp.com/LbMEYTEdxKeL8pycpPk2Rd"
+target="_blank">
+
+💬 JOIN WHATSAPP
+
+</a>
+<div class="card">
+
+<h2>🏆 Daily Tournaments</h2>
+
+<p>
+Join exciting daily Free Fire tournaments and compete with top players.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>💸 Instant Withdraw</h2>
+
+<p>
+Fast and secure withdrawals directly to your payment account.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🛡 Fair Play System</h2>
+
+<p>
+Advanced anti-cheat protection ensures fair gameplay for everyone.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🎁 Huge Prize Pool</h2>
+
+<p>
+Win exciting cash rewards, giveaways, and exclusive bonuses every week.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>⚡ Fast Match Results</h2>
+
+<p>
+Tournament results are updated instantly after every match.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🎧 24×7 Support</h2>
+
+<p>
+Need help? Join our WhatsApp community for quick assistance.
+</p>
+
+</div>
+
+<footer>
+
+© 2026 ROYAL BATTLE. All Rights Reserved.
+
+</footer>
+
+</div>
+
+</body>
+</html>
